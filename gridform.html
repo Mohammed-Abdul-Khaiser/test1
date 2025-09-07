@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>grid form</title>
+
+    <style>
+        .container-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+            border: 2px solid black;
+        }
+
+        .grid-1 {
+            grid-column: 1/5;
+        }
+
+        .grid-2 {
+            grid-row: 2/5;
+        }
+
+        .grid-3 {
+            grid-row: 2/4;
+            grid-column: 2/5;
+        }
+
+        .grid-4 {
+            grid-column: 2/5;
+        }
+
+        .box {
+            border: 2px dotted red;
+            max-height: 100px;
+            max-width: auto;
+            min-width: auto;
+            background-color: rgb(149, 214, 237);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-grid">
+        <div class="box grid-1">1</div>
+        <div class="box grid-2">2</div>
+        <div class="box grid-3">3</div>
+        <div class="box grid-4">4</div>
+    </div>
+    <!-- /* .container>.box*9 */ -->
+
+
+    <h1>Welcome to MRECW</h1>
+    <p>We are the Students from Cs And DS from 1st year</p>
+    <h1>Welcome to MRECW</h1>
+
+</body>
+
+</html>

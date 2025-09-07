@@ -1,0 +1,58 @@
+h1 {
+    color: white;
+}
+
+#asd {
+    color: red;
+}
+
+.rf {
+    color: red;
+}
+
+#btn {
+    background-color: Red;
+
+    transition: transform 1.0s;
+}
+
+#btn:hover {
+    color: white;
+    transform: rotateY(180deg)
+}
+
+#form {
+    border: solid red 2px;
+    padding: 10px 30px;
+    margin: 10px 300px;
+    font-size: 15px;
+}
+
+input {
+    border: 5px red solid;
+
+}
+
+input:hover {
+    color: red;
+}
+
+ul {
+    list-style-type: none;
+    /* removes dots */
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin: 5px 0;
+    /* spacing between lines */
+}
+
+body {
+    background-color: black;
+    color: yellow;
+    margin: 10px;
+    border: 10px solid red;
+    padding: 50px 100px 40px 30px;
+}
